@@ -186,10 +186,15 @@ a {
     max-width: 1000px;
     margin: 0 auto 22px;
 
+    color: var(--text-main);
     font-size: clamp(2.2rem, 5vw, 3.6rem);
     font-weight: 800;
-    line-height: 1.15;
+    line-height: 1.2;
     letter-spacing: -1.5px;
+}
+
+.hero h1 span {
+    display: block;
 
     background: linear-gradient(
         90deg,
@@ -201,7 +206,6 @@ a {
     background-clip: text;
     color: transparent;
 }
-
 .hero-description {
     max-width: var(--text-width);
     margin: 0 auto 28px;
@@ -255,6 +259,13 @@ a {
     background: rgba(34, 211, 238, 0.1);
     border-color: var(--primary);
     color: var(--primary);
+}
+
+/* CENTRE STANDALONE SECTION BUTTONS */
+
+.container > .btn {
+    display: table;
+    margin: 25px auto 0;
 }
 
 /* HERO TECHNOLOGY TAGS */
