@@ -5,7 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Emotion Resonate – Mood-Triggered Avatar</title>
+    <meta name="description" content="Emotion Resonate is a multimodal AI application exploring text, facial and voice emotion analysis through an interactive mood-matching avatar.">
+
+    <title>Emotion Resonate | Multimodal AI Emotion Analysis</title>
 
     <link rel="stylesheet" href="style.css">
 
@@ -14,51 +16,157 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
-<body>
+<body id="top">
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#top" class="brand">EmotionResonate</a>
+
+            <div class="nav-links">
+                <a href="#overview">Overview</a>
+                <a href="#features">Features</a>
+                <a href="#workflow">Workflow</a>
+                <a href="#technology">Technology</a>
+                <a href="#demo">Demo</a>
+            </div>
+        </div>
+    </nav>
 
     <!-- HERO -->
     <header class="hero">
         <div class="hero-content">
 
-            <p class="project-label">ARTIFICIAL INTELLIGENCE / MULTIMODAL EMOTION ANALYSIS</p>
+            <div class="project-disclaimer">
+                Academic AI Project
+                <span>An experimental multimodal emotion-analysis application, not a clinical or mental-health diagnostic tool.</span>
+            </div>
+
+            <p class="project-label">
+                ARTIFICIAL INTELLIGENCE / MULTIMODAL EMOTION ANALYSIS
+            </p>
 
             <h1>Emotion Resonate: Mood-Triggered Avatar</h1>
 
             <p class="hero-description">
-                An AI-powered emotional companion combining Text, Face
-                and Voice analysis to detect emotions and provide
-                supportive, mood-matching avatar responses.
+                An AI-powered emotional companion combining text, facial
+                and voice analysis to identify emotional patterns and
+                provide supportive, mood-matching avatar responses.
             </p>
 
-            <a href="https://github.com/harshitha-urss/emotion-resonate"
-               class="btn"
-               target="_blank"
-               rel="noopener noreferrer">
-                View Source Code
-            </a>
+            <div class="hero-actions">
+                <a href="https://github.com/harshitha-urss/emotion-resonate"
+                   class="btn"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Source Code
+                </a>
+
+                <a href="https://ai-face-emotion-resonate.netlify.app/"
+                   class="btn btn-secondary"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Explore Live Application
+                </a>
+            </div>
+
+            <div class="hero-meta">
+                <span>React</span>
+                <span>TensorFlow.js</span>
+                <span>Multimodal AI</span>
+                <span>Emotion Analysis</span>
+            </div>
 
         </div>
     </header>
 
     <main>
 
-        <!-- INTRODUCTION -->
-        <section>
+        <!-- OVERVIEW -->
+        <section id="overview">
             <div class="container">
 
-                <h2>Welcome to Emotion Resonate</h2>
+                <p class="section-label">01 / PROJECT OVERVIEW</p>
 
-                <p>
-                    Emotion Resonate is an AI-powered application designed
-                    to help users understand their emotional state through
-                    multiple input modes. The application analyses emotional
-                    signals and provides supportive feedback alongside a
-                    mood-matching avatar.
+                <h2>Understanding Emotions Through AI</h2>
+
+                <p class="section-description">
+                    Emotion Resonate explores how multimodal artificial
+                    intelligence can help users understand emotional
+                    patterns through different interaction methods.
+                    The application analyses text, facial expressions
+                    and voice inputs, then combines emotional feedback
+                    with an interactive mood-matching avatar.
                 </p>
 
-                <p>
-                    Users can choose their preferred interaction method:
-                    <strong>Text, Face or Voice analysis.</strong>
+                <div class="overview-grid">
+
+                    <article class="overview-card">
+                        <h3>Text-Based Analysis</h3>
+                        <p>
+                            Analyse the emotional tone of written
+                            messages and receive supportive feedback.
+                        </p>
+                    </article>
+
+                    <article class="overview-card">
+                        <h3>Facial Emotion Analysis</h3>
+                        <p>
+                            Use webcam input or photo capture to
+                            analyse facial emotional signals.
+                        </p>
+                    </article>
+
+                    <article class="overview-card">
+                        <h3>Voice Emotion Analysis</h3>
+                        <p>
+                            Analyse spoken input and vocal patterns
+                            to identify emotional signals.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROBLEM STATEMENT -->
+        <section class="section-alt" id="problem">
+            <div class="container">
+
+                <p class="section-label">02 / PROBLEM STATEMENT</p>
+
+                <h2>Making Emotional Awareness More Interactive</h2>
+
+                <p class="section-description">
+                    Understanding emotional states can be challenging,
+                    particularly when relying on a single form of
+                    communication. Text, facial expressions and voice
+                    can each provide different emotional signals.
+                </p>
+
+                <p class="section-description">
+                    Emotion Resonate explores a multimodal approach
+                    that brings these interaction methods together
+                    in one application, providing emotion-based
+                    feedback through an engaging avatar experience.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- FEATURES -->
+        <section id="features">
+            <div class="container">
+
+                <p class="section-label">03 / CORE CAPABILITIES</p>
+
+                <h2>Three Modes of Emotion Analysis</h2>
+
+                <p class="section-description">
+                    Users can choose between three input methods
+                    depending on how they want to interact with
+                    the application.
                 </p>
 
                 <div class="feature-grid">
@@ -67,14 +175,14 @@
                         <span class="feature-number">01</span>
                         <h3>Text Analysis</h3>
                         <p>
-                            Enter a message to analyse its emotional tone
-                            and receive supportive feedback.
+                            Enter a message to analyse its emotional
+                            tone and receive supportive feedback.
                         </p>
                     </article>
 
                     <article class="feature-card">
                         <span class="feature-number">02</span>
-                        <h3>Face Analysis</h3>
+                        <h3>Facial Analysis</h3>
                         <p>
                             Use webcam input or photo capture for
                             facial emotion analysis.
@@ -85,17 +193,18 @@
                         <span class="feature-number">03</span>
                         <h3>Voice Analysis</h3>
                         <p>
-                            Use spoken input to analyse vocal patterns
-                            and identify emotional signals.
+                            Provide spoken input to analyse vocal
+                            patterns and identify emotional signals.
                         </p>
                     </article>
 
                     <article class="feature-card">
                         <span class="feature-number">04</span>
-                        <h3>Privacy-Focused Design</h3>
+                        <h3>Mood-Matching Avatar</h3>
                         <p>
-                            The project is designed around local browser
-                            processing, as described in its implementation.
+                            Receive an interactive avatar experience
+                            that responds according to the detected
+                            emotional category.
                         </p>
                     </article>
 
@@ -104,39 +213,18 @@
             </div>
         </section>
 
-        <!-- PROBLEM STATEMENT -->
-        <section class="section-alt">
+        <!-- DEMONSTRATION -->
+        <section class="section-alt" id="demo">
             <div class="container">
 
-                <h2>Problem Statement</h2>
+                <p class="section-label">04 / PROJECT DEMONSTRATION</p>
 
-                <p>
-                    Many individuals find it difficult to recognise
-                    and understand their emotional state in real time.
-                    Traditional emotional support systems may lack
-                    immediate feedback, accessibility and personalised
-                    interaction.
-                </p>
-
-                <p>
-                    Emotion Resonate explores a multimodal AI approach
-                    that analyses text, facial expressions and voice
-                    to identify emotional patterns and provide
-                    supportive responses through an interactive avatar.
-                </p>
-
-            </div>
-        </section>
-
-        <!-- DEMO VIDEO -->
-        <section>
-            <div class="container">
-
-                <h2>Project Demonstration</h2>
+                <h2>Experience Emotion Resonate</h2>
 
                 <p class="section-description">
-                    Watch the demonstration of Emotion Resonate and
-                    its multimodal emotion analysis experience.
+                    Watch the project demonstration to explore
+                    the multimodal emotion-analysis interface
+                    and mood-triggered avatar experience.
                 </p>
 
                 <div class="video-box">
@@ -152,37 +240,41 @@
             </div>
         </section>
 
-        <!-- LIVE WEBSITE -->
-        <section class="section-alt">
+        <!-- LIVE APPLICATION -->
+        <section id="live-application">
             <div class="container">
 
-                <h2>Live Project Website</h2>
+                <p class="section-label">05 / LIVE APPLICATION</p>
 
-                <p>
-                    Explore the Emotion Resonate application and
-                    its available emotion analysis modes.
+                <h2>Try the Interactive Experience</h2>
+
+                <p class="section-description">
+                    Explore the deployed Emotion Resonate application
+                    and interact with its available emotion-analysis modes.
                 </p>
 
                 <a class="btn"
                    href="https://ai-face-emotion-resonate.netlify.app/"
                    target="_blank"
                    rel="noopener noreferrer">
-                    Open Live Website
+                    Open Live Application
                 </a>
 
             </div>
         </section>
 
         <!-- WORKING PROCESS -->
-        <section>
+        <section class="section-alt" id="workflow">
             <div class="container">
 
-                <h2>Working Process</h2>
+                <p class="section-label">06 / SYSTEM WORKFLOW</p>
+
+                <h2>How the Application Works</h2>
 
                 <p class="section-description">
-                    The application follows a multimodal workflow
-                    to analyse emotional signals and generate
-                    supportive avatar-based feedback.
+                    The application follows a multimodal workflow,
+                    from user input and emotion analysis to
+                    supportive feedback and avatar interaction.
                 </p>
 
                 <div class="process-grid">
@@ -192,7 +284,7 @@
                         <h3>Select Input Mode</h3>
                         <p>
                             The user chooses Text, Face or Voice
-                            as the preferred input method.
+                            as the preferred interaction method.
                         </p>
                     </article>
 
@@ -228,17 +320,17 @@
                         <span class="step-number">05</span>
                         <h3>Supportive Feedback</h3>
                         <p>
-                            The application provides a response
-                            based on the detected emotional state.
+                            The application generates a response
+                            based on the identified emotional state.
                         </p>
                     </article>
 
                     <article class="process-step">
                         <span class="step-number">06</span>
-                        <h3>Mood-Matching Avatar</h3>
+                        <h3>Avatar Interaction</h3>
                         <p>
-                            A mood-matching avatar is displayed
-                            to create a more engaging interaction.
+                            A mood-matching avatar creates a more
+                            engaging and interactive experience.
                         </p>
                     </article>
 
@@ -247,11 +339,19 @@
             </div>
         </section>
 
-        <!-- TECHNOLOGIES -->
-        <section class="section-alt">
+        <!-- TECHNOLOGY STACK -->
+        <section id="technology">
             <div class="container">
 
+                <p class="section-label">07 / TECHNOLOGY STACK</p>
+
                 <h2>Technologies Used</h2>
+
+                <p class="section-description">
+                    Frontend development, browser-based interaction
+                    APIs and machine-learning technologies used
+                    to build the application.
+                </p>
 
                 <div class="tech">
                     <span>React</span>
@@ -259,8 +359,9 @@
                     <span>TensorFlow.js</span>
                     <span>Web Speech API</span>
                     <span>WebCam API</span>
-                    <span>HTML</span>
-                    <span>CSS</span>
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>Git</span>
                     <span>GitHub</span>
                     <span>Netlify</span>
                 </div>
@@ -268,16 +369,18 @@
             </div>
         </section>
 
-        <!-- HACKATHON PROOF -->
-        <section>
+        <!-- HACKATHON -->
+        <section class="section-alt" id="hackathon">
             <div class="container">
 
-                <h2>Hackathon Achievement</h2>
+                <p class="section-label">08 / HACKATHON PROJECT</p>
 
-                <p>
+                <h2>Tech Innovation For Good Hackathon</h2>
+
+                <p class="section-description">
                     Emotion Resonate was developed during the
-                    <strong>Tech Innovation For Good Hackathon</strong>
-                    within a 24-hour development period.
+                    Tech Innovation For Good Hackathon within
+                    a 24-hour development period.
                 </p>
 
                 <a class="btn"
@@ -291,24 +394,59 @@
         </section>
 
         <!-- RESULTS -->
-        <section class="section-alt">
+        <section id="results">
             <div class="container">
+
+                <p class="section-label">09 / PROJECT OUTCOMES</p>
 
                 <h2>Results and Observations</h2>
 
-                <p>
+                <p class="section-description">
                     Emotion Resonate demonstrates a multimodal
-                    emotion analysis experience combining text,
-                    facial and voice inputs. The application
-                    integrates emotion classification with
-                    supportive feedback and a mood-matching avatar.
+                    emotion-analysis experience combining text,
+                    facial and voice inputs with emotion classification,
+                    supportive feedback and an interactive avatar.
                 </p>
 
-                <p>
-                    The project explores how multimodal AI can
-                    support more interactive and personalised
-                    emotional awareness experiences.
+                <p class="section-description">
+                    The project explores how different forms of
+                    user input can contribute to a more interactive
+                    and personalised emotional-awareness experience.
                 </p>
+
+                <div class="results-note">
+                    <strong>Project Scope</strong>
+                    <p>
+                        Emotion Resonate is an experimental AI project.
+                        Its emotion classifications are model-generated
+                        estimates and should not be interpreted as
+                        definitive assessments of a person's emotional
+                        state or mental health.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FINAL CTA -->
+        <section class="explore-section">
+            <div class="container">
+
+                <p class="section-label">EXPLORE THE IMPLEMENTATION</p>
+
+                <h2>Explore the Project Further</h2>
+
+                <p>
+                    Discover the source code, explore the live
+                    application and learn more about the project.
+                </p>
+
+                <a href="https://github.com/harshitha-urss/emotion-resonate"
+                   class="btn"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Explore Source Code
+                </a>
 
             </div>
         </section>
@@ -316,8 +454,24 @@
     </main>
 
     <!-- FOOTER -->
-    <footer>
-        <p>Developed by Harshitha M V | AI &amp; ML Engineer</p>
+    <footer class="site-footer">
+        <div class="footer-content">
+
+            <div class="footer-brand">EmotionResonate</div>
+
+            <p class="footer-author">HARSHITHA M V</p>
+
+            <p class="footer-project">
+                Multimodal AI & Emotion Analysis Project
+            </p>
+
+            <p class="footer-role">
+                AI Engineer | Generative AI | Machine Learning | Deep Learning
+            </p>
+
+            <a href="#top" class="back-to-top">Back to top ↑</a>
+
+        </div>
     </footer>
 
 </body>
