@@ -10,7 +10,7 @@ All processing runs locally in the browser to ensure **complete privacy and data
 
 ---
 
-## 🎥 Project Demo Video
+## Project Demo Video
  https://youtu.be/E_-BqqesH2s
 
 ---
@@ -18,9 +18,9 @@ All processing runs locally in the browser to ensure **complete privacy and data
 ## What is Emotion Resonate?
 
 Emotion Resonate helps users understand their emotional state in real time by analyzing:
-- ✍ **Text input**
-- 📷 **Facial expressions**
-- 🎤 **Voice tone**
+- **Text input**
+- **Facial expressions**
+- **Voice tone**
 
 It then:
 - Detects the emotion
